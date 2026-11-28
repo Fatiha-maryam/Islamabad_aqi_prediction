@@ -1,3 +1,5 @@
+**Note:** The live demo is currently unavailable - the MongoDB cluster was deleted and GitHub Actions were stopped after a long period of inactivity. All project code and structure are still available in this repository.
+
 # Islamabad AQI Forecasting System
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://islamabad-aqi-forecast.streamlit.app/)  
